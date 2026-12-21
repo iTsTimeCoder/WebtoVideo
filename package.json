@@ -1,0 +1,8 @@
+{
+  "name": "html2video",
+  "version": "1.0.0",
+  "description": "Render an HTML page to MP4 frame by frame (up to 4K) with Puppeteer and FFmpeg",
+  "type": "module",
+  "scripts": { "render": "node render.mjs" },
+  "dependencies": { "puppeteer": "^24.0.0" }
+}
