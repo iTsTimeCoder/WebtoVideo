@@ -4,6 +4,8 @@ Build a scene as a web page (HTML/CSS/JS), then render it to MP4 at up to 4K or 
 A headless Chrome opens the page, jumps to each moment in time, takes a screenshot,
 and pipes the frames to FFmpeg. You control everything; nothing depends on real time.
 
+<video src="demo-4k.mp4" controls width="100%"></video>
+
 ## Setup
 1. Install Node.js 18+ and FFmpeg (`ffmpeg -version` must work in a terminal).
 2. `npm install`   (downloads Puppeteer and its own Chrome)
